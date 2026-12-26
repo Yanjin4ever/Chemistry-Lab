@@ -1,0 +1,6 @@
+{
+  "name": "晶析实验室",
+  "description": "基于离子与分子性质计算的无菌级液态玻璃无机化学反应模拟游戏，涵盖氧化还原、复分解、热分解与电解等经典反应。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
